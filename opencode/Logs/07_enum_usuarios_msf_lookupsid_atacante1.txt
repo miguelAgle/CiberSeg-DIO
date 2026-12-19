@@ -1,0 +1,17 @@
+[*] Processing /tmp/enum2.rc for ERB directives.
+resource (/tmp/enum2.rc)> spool /tmp/msf_enum_sid.log
+[*] Spooling to file /tmp/msf_enum_sid.log...
+resource (/tmp/enum2.rc)> use auxiliary/scanner/smb/smb_lookupsid
+[*] Setting default action LOCAL - view all 2 actions with the show actions command
+[*] New in Metasploit 6.4 - This module can target a SESSION or an RHOST
+resource (/tmp/enum2.rc)> set RHOSTS alvo
+RHOSTS => alvo
+resource (/tmp/enum2.rc)> set THREADS 8
+THREADS => 8
+resource (/tmp/enum2.rc)> run
+[-] 172.18.0.2:445 - Error: RubySMB::Error::UnexpectedStatusCode The server responded with an unexpected status code: STATUS_OBJECT_NAME_NOT_FOUND
+[*] alvo: - Scanned 1 of 1 hosts (100% complete)
+[*] Auxiliary module execution completed
+resource (/tmp/enum2.rc)> spool off
+[*] Spooling is now disabled
+resource (/tmp/enum2.rc)> exit

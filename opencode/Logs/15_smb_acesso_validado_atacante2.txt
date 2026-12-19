@@ -1,0 +1,45 @@
+== lista de compartilhamentos autenticado ==
+
+	Sharename       Type      Comment
+	---------       ----      -------
+	print$          Disk      Printer Drivers
+	tmp             Disk      oh noes!
+	opt             Disk      
+	IPC$            IPC       IPC Service (alvo server (Samba 3.0.20-Debian))
+	ADMIN$          IPC       IPC Service (alvo server (Samba 3.0.20-Debian))
+	msfadmin        Disk      Home Directories
+Reconnecting with SMB1 for workgroup listing.
+
+	Server               Comment
+	---------            -------
+
+	Workgroup            Master
+	---------            -------
+	WORKGROUP            ALVO
+
+== acesso ao compartilhamento msfadmin (home) ==
+Current directory is \\alvo\msfadmin\
+  .                                   D        0  Sat Dec 19 16:24:56 2026
+  ..                                 DR        0  Fri Apr 16 07:16:02 2010
+  .ssh                               DH        0  Tue May 18 02:43:18 2010
+  .profile                            H      586  Wed Mar 17 00:12:59 2010
+  .rhosts                            AH        4  Sun May 20 19:22:32 2012
+  .bash_history                       H        0  Sat Dec 19 16:15:51 2026
+  .sudo_as_admin_successful           H        0  Tue Apr 11 11:53:19 2017
+  .distcc                            DH        0  Sat Apr 17 19:11:00 2010
+  vulnerable                          D        0  Wed Apr 28 04:44:17 2010
+
+		441747468 blocks of size 1024. 381515552 blocks available
+
+== acesso ao compartilhamento tmp ==
+Current directory is \\alvo\tmp\
+  .                                   D        0  Sat Dec 19 16:25:14 2026
+  ..                                 DR        0  Sat Dec 19 16:15:51 2026
+  .X11-unix                          DH        0  Sun Jan 28 06:14:49 2018
+  .ICE-unix                          DH        0  Sun Jan 28 03:08:08 2018
+  826.jsvc_up                         R        0  Sun Jan 28 07:08:40 2018
+  810.jsvc_up                         R        0  Sun Jan 28 03:54:31 2018
+  1582.jsvc_up                        R        0  Sun Jan 28 04:01:49 2018
+  1823.jsvc_up                        R        0  Sun Jan 28 02:57:44 2018
+
+		441747468 blocks of size 1024. 381515552 blocks available

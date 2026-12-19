@@ -1,0 +1,17 @@
+[*] Processing /tmp/smbver.rc for ERB directives.
+resource (/tmp/smbver.rc)> spool /tmp/msf_smb_version.log
+[*] Spooling to file /tmp/msf_smb_version.log...
+resource (/tmp/smbver.rc)> use auxiliary/scanner/smb/smb_version
+resource (/tmp/smbver.rc)> set RHOSTS alvo
+RHOSTS => alvo
+resource (/tmp/smbver.rc)> set THREADS 8
+THREADS => 8
+resource (/tmp/smbver.rc)> run
+[*] 172.18.0.2:445        - SMB Detected (versions: 1) (preferred dialect: ) (signatures: optional)
+[+] 172.18.0.2:445        -   Host is running Unix
+[*] 172.18.0.2:445        -   SMB signing is not required
+[*] alvo                  - Scanned 1 of 1 hosts (100% complete)
+[*] Auxiliary module execution completed
+resource (/tmp/smbver.rc)> spool off
+[*] Spooling is now disabled
+resource (/tmp/smbver.rc)> exit

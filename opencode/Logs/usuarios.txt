@@ -1,0 +1,7 @@
+god
+deus
+user
+msfadmin
+admin
+administrator
+root

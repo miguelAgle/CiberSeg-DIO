@@ -1,0 +1,17 @@
+[*] Processing /tmp/enum.rc for ERB directives.
+resource (/tmp/enum.rc)> spool /tmp/msf_enum_users.log
+[*] Spooling to file /tmp/msf_enum_users.log...
+resource (/tmp/enum.rc)> use auxiliary/scanner/smb/smb_enumusers
+[*] New in Metasploit 6.4 - This module can target a SESSION or an RHOST
+resource (/tmp/enum.rc)> set RHOSTS alvo
+RHOSTS => alvo
+resource (/tmp/enum.rc)> set THREADS 8
+THREADS => 8
+resource (/tmp/enum.rc)> run
+[-] 172.18.0.2:445 - SAMR connection failed: Msf::Exploit::Remote::MsSamr::MsSamrUnknownError The server responded with an unexpected status code: STATUS_OBJECT_NAME_NOT_FOUND
+[-] 172.18.0.2:445 - SAMR connection failed: Msf::Exploit::Remote::MsSamr::MsSamrUnknownError The server responded with an unexpected status code: STATUS_OBJECT_NAME_NOT_FOUND
+[*] alvo: - Scanned 1 of 1 hosts (100% complete)
+[*] Auxiliary module execution completed
+resource (/tmp/enum.rc)> spool off
+[*] Spooling is now disabled
+resource (/tmp/enum.rc)> exit

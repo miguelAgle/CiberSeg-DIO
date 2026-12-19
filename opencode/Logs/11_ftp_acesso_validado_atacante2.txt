@@ -1,0 +1,13 @@
+== validacao FTP (msfadmin/msfadmin) ==
+Connected to alvo.
+220 ProFTPD 1.3.1 Server (Debian) [::ffff:172.18.0.2]
+331 Password required for msfadmin
+230 User msfadmin logged in
+Remote system type is UNIX.
+Using binary mode to transfer files.
+Remote directory: /home/msfadmin
+229 Entering Extended Passive Mode (|||62231|)
+150 Opening ASCII mode data connection for file list
+drwxr-xr-x   6 msfadmin msfadmin     4096 Apr 28  2010 vulnerable
+226 Transfer complete
+221 Goodbye.

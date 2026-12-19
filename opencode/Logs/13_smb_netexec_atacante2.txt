@@ -1,0 +1,70 @@
+SMB                      172.18.0.2      445    ALVO             [*] Unix (name:ALVO) (domain:ALVO) (signing:False) (SMBv1:True) (Null Auth:True)
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\god:123456 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\deus:123456 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\user:123456 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\msfadmin:123456 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\admin:123456 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\administrator:123456 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\root:123456 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\god:1234567 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\deus:1234567 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\user:1234567 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\msfadmin:1234567 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\admin:1234567 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\administrator:1234567 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\root:1234567 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\god:12345678 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\deus:12345678 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\user:12345678 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\msfadmin:12345678 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\admin:12345678 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\administrator:12345678 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\root:12345678 STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\god:god STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\deus:god STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\user:god STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\msfadmin:god STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\admin:god STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\administrator:god STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\root:god STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\god:deus STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\deus:deus STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\user:deus STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\msfadmin:deus STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\admin:deus STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\administrator:deus STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\root:deus STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\god:password STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\deus:password STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\user:password STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\msfadmin:password STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\admin:password STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\administrator:password STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\root:password STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\god:senha STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\deus:senha STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\user:senha STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\msfadmin:senha STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\admin:senha STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\administrator:senha STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\root:senha STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\god:qwerty STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\deus:qwerty STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\user:qwerty STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\msfadmin:qwerty STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\admin:qwerty STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\administrator:qwerty STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\root:qwerty STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\god:msfadmin STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\deus:msfadmin STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [-] ALVO\user:msfadmin STATUS_LOGON_FAILURE 
+SMB                      172.18.0.2      445    ALVO             [+] ALVO\msfadmin:msfadmin 
+SMB                      172.18.0.2      445    ALVO             [*] Enumerated shares
+SMB                      172.18.0.2      445    ALVO             Share           Permissions     Remark
+SMB                      172.18.0.2      445    ALVO             -----           -----------     ------
+SMB                      172.18.0.2      445    ALVO             print$          READ            Printer Drivers
+SMB                      172.18.0.2      445    ALVO             tmp             READ,WRITE      oh noes!
+SMB                      172.18.0.2      445    ALVO             opt             READ            
+SMB                      172.18.0.2      445    ALVO             IPC$                            IPC Service (alvo server (Samba 3.0.20-Debian))
+SMB                      172.18.0.2      445    ALVO             ADMIN$                          IPC Service (alvo server (Samba 3.0.20-Debian))
+SMB                      172.18.0.2      445    ALVO             msfadmin        READ,WRITE      Home Directories

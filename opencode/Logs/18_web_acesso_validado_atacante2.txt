@@ -1,0 +1,8 @@
+== login DVWA com credencial extraida via SQLi: gordonb/abc123 ==
+HTTP/1.1 302 Found
+Location: index.php
+== pagina inicial apos login ==
+Welcome
+Welcome to Damn Vulnerable Web App!
+logged in as 'gordonb'
+gordonb
